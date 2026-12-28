@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi there, I'm Nasr Al-Mahashshi 👋
+**Mobile Application Developer (Flutter & Dart) | ICT Graduate**
 
-<!--
-**nasr1-eng/nasr1-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Focused on building structured, maintainable mobile applications using **Clean Architecture**, **Riverpod / BLoC / Provider**, and **GoRouter**, with hands-on experience in **Firebase** integrations, local persistence, and automated UI/widget testing.
 
-Here are some ideas to get you started:
+- 🎓 B.Sc. in Information & Communications Technology (ICT) — Saba Region University
+- 📱 Currently building **Bayan** (Material 3, Riverpod, GoRouter, modular widget & test structure)
+- 🔒 Background in network security fundamentals, packet analysis, and data mining workflows
+- 🌍 Open to remote mobile engineering roles, freelance collaborations, and international opportunities
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Tech Stack
+- **Mobile & UI:** Flutter, Dart, Material 3, GoRouter
+- **State & Architecture:** Clean Architecture, Riverpod, BLoC / Cubit, Provider
+- **Backend & Storage:** Firebase (Auth, Firestore, Storage, Messaging), Isar, Hive, SharedPreferences
+- **Testing & Tooling:** Flutter Test (Unit & Widget Tests), Git, GitHub, VS Code, Cursor, Android Studio
